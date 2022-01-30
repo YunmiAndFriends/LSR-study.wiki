@@ -73,4 +73,7 @@
  
   title = "이미지에 마우스 올라놓았을 때 나오는 메시지"
 
-> `<th>` `<tr>` `<td>`: 표를 표현하는 태그(table header, table row, table data)
+> `<table>` `<th>` `<tr>` `<td>`: 표를 표현하는 태그(table header, table row, table data)
+
+* 속성:
+  border = "테두리 굵기 숫자"
