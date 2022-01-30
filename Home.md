@@ -1,4 +1,4 @@
-# LSR-study wiki
+[HTML](https://github.com/YunmiAndFriends/LSR-study/wiki/HTML)
 
 ## HTML의 역사
 GML(1960) -> SGML(꺽쇠 사용 시작) -> SGMLguid(17개 태그있었음) ->HTML(a태그 추가한 것)
