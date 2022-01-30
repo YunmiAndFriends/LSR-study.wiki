@@ -76,4 +76,5 @@
 > `<table>` `<th>` `<tr>` `<td>`: 표를 표현하는 태그(table header, table row, table data)
 
 * 속성:
+
   border = "테두리 굵기 숫자"
