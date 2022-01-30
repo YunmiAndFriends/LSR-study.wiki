@@ -15,9 +15,9 @@
            (선택)title = 마우스 올려놨을 때 보이는 글 작성 
 
 ### 태그의 중첩과 목록
-    `<li>` : 목록을 표현하는 태그 (list)
-    `<ul>` : 순서가 없는 리스트 (unordered list)
-    `<ol>` : 순서가 있는 리스트 (ordered list) ex. 1. HTML 2. CSS
+> `<li>` : 목록을 표현하는 태그 (list)
+> `<ul>` : 순서가 없는 리스트 (unordered list)
+> `<ol>` : 순서가 있는 리스트 (ordered list) ex. 1. HTML 2. CSS
 
 ### 변천사와 통계
     HTML의 연대기 : HTML 1 ~ HTML 5
