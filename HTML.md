@@ -77,4 +77,10 @@
 
 * 속성:
 
-  border = "테두리 굵기 숫자"
+  border = "테두리 굵기 숫자" (table에)
+
+  rowspan = "세로 병합할 칸 숫자" (td에)
+
+  colspan = "가로 병합할 칸 숫자" (td에)
+
+> `<form>` :
