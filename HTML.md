@@ -90,4 +90,29 @@
 
 
 *** form <a id= "N7"></a>
-> `<form>` :
+> `<form>`: 
+
+* 속성:
+  
+  action = "입력한 데이터를 서버로 보낼 때 도착할 url"
+
+
+> `<input>`: 입력 창
+
+  type = 입력할 값의 타입 ("text", "password") password로 하면 암호화 *
+
+  name = 이름 설정
+
+  value = 미리 보여줄 default 값
+
+> `<textarea>`: 여러 줄 입력창
+
+* 속성:
+
+  rows = "2" 2줄 입력 가능
+
+  cols = "50" 50글자 입력 가능
+
+
+default 값 설정을 원할 시 : 태그의 안쪽에 입력
+ex. <textarea row="2"> default </textarea>
