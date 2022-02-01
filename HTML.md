@@ -8,6 +8,8 @@
 6. [표](#N6)
 7. [form](#N7)
 8. [정보로서의 HTML](#N8)
+9. [의미론적인 태그](#N9)
+10. [검색엔진 최적화](#N10)
 
 ***
 
@@ -181,4 +183,11 @@
 
 #### `<meta>`: 데이터를 설명하는 meta데이터
 
-#### `<header>` `<footer>` : semantic tag
+## 의미론적인 태그 <a id= "N9"></a>
+
+#### `<header>` `<footer>` `<article>` `<section>`: semantic tag(의미론적인 태그)
+
+
+## 검색엔진 최적화 <a id= "N10"></a>
+
+seo : Search Engine Optimization
