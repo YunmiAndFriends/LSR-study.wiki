@@ -20,7 +20,7 @@
 ## 하이퍼텍스트와 속성 <a id= "N2"></a>
 
 
-* `<a>` : 링크를 거는 태그 (anchor)     
+#### `<a>` : 링크를 거는 태그 (anchor)     
 
  속성 :
 
@@ -31,13 +31,13 @@
       title = "마우스 올려놨을 때 보이는 글 작성"
 
 ## 태그의 중첩과 목록 <a id= "N3"></a>
-* `<li>` : 목록을 표현하는 태그 (list)
+#### `<li>` : 목록을 표현하는 태그 (list)
 
 
-* `<ul>` : 순서가 없는 리스트 (unordered list)
+#### `<ul>` : 순서가 없는 리스트 (unordered list)
 
 
-* `<ol>` : 순서가 있는 리스트 (ordered list) ex. 1. HTML 2. CSS
+#### `<ol>` : 순서가 있는 리스트 (ordered list) ex. 1. HTML 2. CSS
 
 `<ul>`
 
@@ -49,7 +49,7 @@
 
 
 ## 변천사와 통계 <a id= "N4"></a>
-* HTML의 연대기 : HTML 1 ~ HTML 5
+  HTML의 연대기 : HTML 1 ~ HTML 5
 
   1부터 지금까지 살아 있는 태그들은 상당히 중요한 태그
   
@@ -57,11 +57,11 @@
 
 
 ## 자주 쓰이는 태그 `<>` <a id= "N5"></a>
-* `<p>`: 단락을 표현하는 태그 (paragraph)
+#### `<p>`: 단락을 표현하는 태그 (paragraph)
 
-* `<br>` 줄바꿈을 할 때 사용하는 태그 (A forced line-break)
+#### `<br>` 줄바꿈을 할 때 사용하는 태그 (A forced line-break)
 
-* `<img>`: 웹사이트에 이미지를 포함시키는 태그 (image)
+#### `<img>`: 웹사이트에 이미지를 포함시키는 태그 (image)
 
    태그를 닫을 필요가 없음
 
@@ -78,7 +78,7 @@
 
 ## 표 <a id= "N6"></a>
 
-* `<table>` `<th>` `<tr>` `<td>`: 표를 표현하는 태그(table header, table row, table data)
+#### `<table>` `<th>` `<tr>` `<td>`: 표를 표현하는 태그(table header, table row, table data)
 
  속성:
 
@@ -90,7 +90,7 @@
 
 
 ## form <a id= "N7"></a>
-### `<form>`: 
+#### `<form>`: 
 
  속성:
    
@@ -99,28 +99,28 @@
 
 
 
-
-### `<input>`: 입력 창
+#### `<input>`: 입력 창
 
  속성:
 
-      type = 입력할 값의 타입 ("text", "password", "radio") 
+      type = 입력할 값의 타입 ("text", "password", "radio", "checkbox") 
 
       password로 하면 암호화 *
 
-      radio로 하면 선택할 수 있는 버튼
+      radio는 단일 선택 버튼
 
-      - type="radio" name="but" 설정 시 버튼 하나 클릭 시 다른 버튼 클릭제거
+      checkbox는 다중 선택 버튼
 
+      checked 는 radio, checkbox 사용 시 쓰는 속성 값으로, defatlt로 선택해 놓을 부분에 넣어줌
 
 
       name = 이름 설정(서버로 전송할 이름)
 
-      value = 미리 보여줄 default 값
+      value = 미리 보여줄 default 값 또는 넘어갈 값(name을 통일 시킬 때는 value값으로 구분을 줘야 함)
 
 
 
-### `<textarea>`: 여러 줄 입력창
+#### `<textarea>`: 여러 줄 입력창
 
  속성:
 
@@ -137,7 +137,7 @@
 
 ## dropdown list: 제한된 공간에서 여러 가지 선택지 중 하나를 선택하는 form tag
 
-### `<select>`: 선택할 수 있도록 해주는 태그
+#### `<select>`: 선택할 수 있도록 해주는 태그
 
  속성: 
 
@@ -146,7 +146,7 @@
 
        multiple: ctrl 이용하여 다중 선택 가능
  
-### `<option>`: 선택지 태그 (select 태그 안에 넣음)
+#### `<option>`: 선택지 태그 (select 태그 안에 넣음)
 
  속성: 
 
