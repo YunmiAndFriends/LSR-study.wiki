@@ -20,6 +20,14 @@
 
 
 ## 선택자와 선언 <a id= "N2"></a>
+`<style>`
 
+  `h1{color:red;`
 
+  `text-decoration:underline;}`
+
+`</style>`
+
+여기서 h1은 selector
+color: red; text-decoration: underline; 은 decoration
 
