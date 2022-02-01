@@ -3,7 +3,7 @@
 1. [html과 css가 만나는 법](#N1) 
 2. [선택자와 선언](#N2)
 3. [선택자의 종류](#N3)
-4. [](#N4)
+4. [부모 자식 선택자](#N4)
 5. [](#N5)
 6. [](#N6)
 7. [](#N7)
@@ -45,7 +45,15 @@ decoration = color: red; text-decoration: underline;
 **class 선택자** : css 사용 시 속성 앞에 . 붙여줌 (여러 개의 속성 스타일을 넣어줄 때)
 
 
-**부모 자식 선택자** : 
+## 부모 자식 선택자 <a id= "N4"></a>
+ex.
 
+`<style>`
 
+   `ul li{color: red;}`
 
+   `#lecture>li{border: 1px solid royalblue;}`  ( > 사용 시 직계 li만 해당)
+
+   `ul, ol{background-color: powderblue;}`   (ul, ol 모두 같은 style 주고 싶을 때)
+
+`</style>`
