@@ -177,11 +177,8 @@
 
 
 ## 정보로서의 HTML <a id= "N8"></a>
+#### `<font>`: 글씨에 대해 꾸며줌. 글에 대한 정보일 뿐. 설명은 하고 있지 않음.
 
+#### `<meta>`: 데이터를 설명하는 meta데이터
 
-
-####`<font>`: 글씨에 대해 꾸며줌. 글에 대한 정보일 뿐. 설명은 하고 있지 않음.
-
-####`<meta>`: 데이터를 설명하는 meta데이터
-
-####`<header>` `<footer>` : semantic tag
+#### `<header>` `<footer>` : semantic tag
