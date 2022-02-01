@@ -148,6 +148,7 @@
 #### `<label>` : 이름표
 
  속성: 
+
       for = input의 id값과 같은 값 입력하여 이름을 줌
 
 
@@ -161,7 +162,7 @@
 
     - default 값 설정을 원할 시 : 태그의 안쪽에 입력
 
-     ex. <textarea rows="2"> default </textarea>
+      ex. <textarea rows="2"> default </textarea>
 
 
 
