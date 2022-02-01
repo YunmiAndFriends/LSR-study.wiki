@@ -103,10 +103,24 @@
 
       -method 속성 값  (지정하지 않을 시 get이 default)
 
-      get = url을 이용하여 데이터 전송하는 방식
+        get = url을 이용하여 데이터 전송하는 방식
 
-      post = 데이터 숨겨서 전송 (안전함)
+        post = 데이터 숨겨서 전송 (안전함)
 
+
+
+      autocomplete = 자동 완성 기능
+
+      -autocomplete 속성 값 (자동 완성 기능 on/off)
+
+        on = 자동 완성 켬 (form 태그 안에 있는 모든 input에 대해)
+    
+        off = 자동 완성 끔 (form 태그 안에 있는 모든 input에 대해)
+ 
+      특정한 input에만 따로 설정하고 싶다면 그 input에 또 autocomplete하면 됨
+
+
+      placeholder = "default 값"
 
 
 
@@ -141,9 +155,27 @@
 
       hidden = ui가 필요없거나, 몰래 서버쪽으로 전달해야 하는 경우      
 
-      number = 숫자만 입력 가능
+      number = 숫자만 입력 가능 (문자 안 써짐)
 
-      
+      data = 연도 월 일
+
+      month = 연도 월
+
+      week = 연도 n번째 주
+
+      time = 연도 시간
+
+      email = 이메일 입력( 이메일이 아닌 걸 입력하면 오류 메시지 띄워줌)
+
+      search = 검색할 때 사용
+
+      tel = 전화번호 입력
+
+      url = url 입력 (ulr 아닐 시 오류 메시지 띄워줌)
+
+      range = 슬라이더 생성됨 (min, max값 설정하면 그 숫자 담을 수 있음)
+
+
 
 #### `<label>` : 이름표
 
