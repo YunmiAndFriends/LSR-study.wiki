@@ -99,24 +99,39 @@
 
 
 
-#### `<input>`: 입력 창
+#### `<input>`: 
 
  속성:
 
       type = 입력할 값의 타입 ("text", "password", "radio", "checkbox") 
 
-      password로 하면 암호화 *
-
-      radio는 단일 선택 버튼
-
-      checkbox는 다중 선택 버튼
-
-      checked 는 radio, checkbox 사용 시 쓰는 속성 값으로, defatlt로 선택해 놓을 부분에 넣어줌
-
-
       name = 이름 설정(서버로 전송할 이름)
 
       value = 미리 보여줄 default 값 또는 넘어갈 값(name을 통일 시킬 때는 value값으로 구분을 줘야 함)
+  
+      onclick = 클릭 시 발생할 이벤트
+
+
+      -input 속성 값    
+
+      text = 글씨 입력
+
+      password = 암호화 *
+
+      radio = 단일 선택 버튼
+
+      checkbox = 다중 선택 버튼
+
+      checked = radio, checkbox 사용 시 쓰는 속성 값으로, defatlt로 선택해 놓을 부분에 넣어줌
+
+      submit = 전송 버튼 (클릭 시 전송 이벤트 발생하는 버튼)
+
+      button = 버튼 (ui만 있는 버튼)
+
+
+
+
+      
 
 
 
