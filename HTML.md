@@ -123,7 +123,7 @@
       onclick = 클릭 시 발생할 이벤트
 
 
-      -input 속성 값    
+      -type 속성 값    
 
       text = 글씨 입력
 
