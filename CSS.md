@@ -2,7 +2,7 @@
 
 1. [html과 css가 만나는 법](#N1) 
 2. [선택자와 선언](#N2)
-3. [](#N3)
+3. [선택자의 종류](#N3)
 4. [](#N4)
 5. [](#N5)
 6. [](#N6)
@@ -16,10 +16,13 @@
 
 ## html과 css가 만나는 법 <a id= "N1"></a>
 1. 태그 안에 style="color:red" 를 직접 넣어 사용
+
 2. head 태그 안에 style태그 만들어서 사용 -> h2{color:blue}
 
 
 ## 선택자와 선언 <a id= "N2"></a>
+ex.
+
 `<style>`
 
   `h1{color:red;`
@@ -28,6 +31,21 @@
 
 `</style>`
 
-여기서 h1은 selector
-color: red; text-decoration: underline; 은 decoration
+selector = h1
+
+decoration = color: red; text-decoration: underline;
+
+
+## 선택자의 종류 <a id= "N3"></a>
+
+**tag 선택자** : 태그 안에 사용(id="" , class="")
+
+**id 선택자** : css 사용 시 속성 앞에 # 붙여줌 (한 가지 속성에 유일하게 사용할 때)
+
+**class 선택자** : css 사용 시 속성 앞에 . 붙여줌 (여러 개의 속성 스타일을 넣어줄 때)
+
+
+**부모 자식 선택자** : 
+
+
 
