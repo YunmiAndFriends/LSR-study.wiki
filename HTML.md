@@ -109,19 +109,6 @@
 
 
 
-      autocomplete = 자동 완성 기능
-
-      -autocomplete 속성 값 (자동 완성 기능 on/off)
-
-        on = 자동 완성 켬 (form 태그 안에 있는 모든 input에 대해)
-    
-        off = 자동 완성 끔 (form 태그 안에 있는 모든 input에 대해)
- 
-      특정한 input에만 따로 설정하고 싶다면 그 input에 또 autocomplete하면 됨
-
-
-      placeholder = "default 값"
-
 
 
 #### `<input>`: 
@@ -136,8 +123,36 @@
   
       onclick = 클릭 시 발생할 이벤트
 
+      placeholder = "default 값"
 
-      -type 속성 값    
+      autofocus = 사용자가 페이지에 접근했을 때 커서를 주고 싶은 input창에 입력
+
+      required = 입력을 안 하고 제출할 시(서버로 보낼 시) 오류 메시지 띄워줌(유효성 관계 있음)
+
+      pattern = 입력 제한 (정규 표현식)
+      ex. [a-zA-Z] => 알파벳 한 글자
+          [a-zA-Z][a-zA-Z] => 알파벳 두 글자
+          [a-zA-Z].  => . 은 어떤 문자든 상관없다는 뜻
+          [a-zA-Z].+  => -+ 는 어떠한 문자든 하나 이상 있어야 한다는 뜻
+          [a-zA-Z].+[0-9] => 마지막이 숫자로 끝나야 한다는 뜻 
+
+      autocomplete = 자동 완성 기능
+
+      -autocomplete 속성 값 (자동 완성 기능 on/off)
+
+        on = 자동 완성 켬 (form 태그 안에 있는 모든 input에 대해)
+    
+        off = 자동 완성 끔 (form 태그 안에 있는 모든 input에 대해)
+ 
+        특정한 input에만 따로 설정하고 싶다면 그 input에 또 autocomplete하면 됨
+
+ 
+
+      
+
+
+
+##### input type 속성 값    
 
       text = 글씨 입력
 
