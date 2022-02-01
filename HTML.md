@@ -11,33 +11,33 @@
 ***
 
 
-### HTML의 역사 <a id= "N1"></a>
+## HTML의 역사 <a id= "N1"></a>
 1.  GML(1960) 
 2.  SGML(꺽쇠 사용 시작) 
 3. SGMLguid(17개 태그있었음) 
 4. HTML(a태그 추가한 것)
 
-### 하이퍼텍스트와 속성 <a id= "N2"></a>
+## 하이퍼텍스트와 속성 <a id= "N2"></a>
 
 
 * `<a>` : 링크를 거는 태그 (anchor)     
 
-* 속성 :
+ 속성 :
 
-   href = "이동 하고 싶은 링크 작성" 
+      href = "이동 하고 싶은 링크 작성" 
 
-   target = 새로운 파일로 열고 싶을 때 "_blank" 사용
+      target = 새로운 파일로 열고 싶을 때 "_blank" 사용
 
-   title = "마우스 올려놨을 때 보이는 글 작성"
+      title = "마우스 올려놨을 때 보이는 글 작성"
 
-### 태그의 중첩과 목록 <a id= "N3"></a>
-> `<li>` : 목록을 표현하는 태그 (list)
-
-
-> `<ul>` : 순서가 없는 리스트 (unordered list)
+## 태그의 중첩과 목록 <a id= "N3"></a>
+* `<li>` : 목록을 표현하는 태그 (list)
 
 
-> `<ol>` : 순서가 있는 리스트 (ordered list) ex. 1. HTML 2. CSS
+* `<ul>` : 순서가 없는 리스트 (unordered list)
+
+
+* `<ol>` : 순서가 있는 리스트 (ordered list) ex. 1. HTML 2. CSS
 
 `<ul>`
 
@@ -48,73 +48,106 @@
 이렇게 중첩하여 사용 가능
 
 
-### 변천사와 통계 <a id= "N4"></a>
+## 변천사와 통계 <a id= "N4"></a>
 * HTML의 연대기 : HTML 1 ~ HTML 5
 
   1부터 지금까지 살아 있는 태그들은 상당히 중요한 태그
   
-  통계상 자주 쓰이는 태그 및 속성도 중요한 태그
+  통계상 자주 쓰이는 태그 및 속성도 중요
 
 
-### 자주 쓰이는 태그 `<>` <a id= "N5"></a>
-> `<p>`: 단락을 표현하는 태그 (paragraph)
+## 자주 쓰이는 태그 `<>` <a id= "N5"></a>
+* `<p>`: 단락을 표현하는 태그 (paragraph)
 
-> `<br>` 줄바꿈을 할 때 사용하는 태그 (A forced line-break)
+* `<br>` 줄바꿈을 할 때 사용하는 태그 (A forced line-break)
 
-> `<img>`: 웹사이트에 이미지를 포함시키는 태그 (image)
+* `<img>`: 웹사이트에 이미지를 포함시키는 태그 (image)
 
-* 태그를 닫을 필요가 없음
+   태그를 닫을 필요가 없음
 
-* 속성: 
+ 속성: 
 
-  src = "이미지 이름(확장자까지)"
+      src = "이미지 이름(확장자까지)"
 
-  width, height = "사진의 크기(너비, 높이)"
+      width, height = "사진의 크기(너비, 높이)"
 
-  alt (alternative text) = "이미지가 깨져서 나오지 않을 시 나오는 대안 메시지"
+      alt (alternative text) = "이미지가 깨져서 나오지 않을 시 나오는 대안 메시지"
  
-  title = "이미지에 마우스 올라놓았을 때 나오는 메시지"
+      title = "이미지에 마우스 올라놓았을 때 나오는 메시지"
 
 
-*** 표 <a id= "N6"></a>
+## 표 <a id= "N6"></a>
 
-> `<table>` `<th>` `<tr>` `<td>`: 표를 표현하는 태그(table header, table row, table data)
+* `<table>` `<th>` `<tr>` `<td>`: 표를 표현하는 태그(table header, table row, table data)
 
-* 속성:
+ 속성:
 
-  border = "테두리 굵기 숫자" (table에)
+      border = "테두리 굵기 숫자" (table에)
 
-  rowspan = "세로 병합할 칸 숫자" (td에)
+      rowspan = "세로 병합할 칸 숫자" (td에)
 
-  colspan = "가로 병합할 칸 숫자" (td에)
-
-
-*** form <a id= "N7"></a>
-> `<form>`: 
-
-* 속성:
-  
-  action = "입력한 데이터를 서버로 보낼 때 도착할 url"
+      colspan = "가로 병합할 칸 숫자" (td에)
 
 
-> `<input>`: 입력 창
+## form <a id= "N7"></a>
+### `<form>`: 
 
-  type = 입력할 값의 타입 ("text", "password") password로 하면 암호화 *
-
-  name = 이름 설정
-
-  value = 미리 보여줄 default 값
-
-> `<textarea>`: 여러 줄 입력창
-
-* 속성:
-
-  rows = "2" 2줄 입력 가능
-
-  cols = "50" 50글자 입력 가능
+ 속성:
+   
+      action = "입력한 데이터를 서버로 보낼 때 도착할 url"
 
 
-default 값 설정을 원할 시 : 태그의 안쪽에 입력
 
 
-ex. <textarea rows="2"> default </textarea>
+
+### `<input>`: 입력 창
+
+ 속성:
+
+      type = 입력할 값의 타입 ("text", "password", "radio") 
+
+      password로 하면 암호화 *
+
+      radio로 하면 선택할 수 있는 버튼
+
+      - type="radio" name="but" 설정 시 버튼 하나 클릭 시 다른 버튼 클릭제거
+
+
+
+      name = 이름 설정(서버로 전송할 이름)
+
+      value = 미리 보여줄 default 값
+
+
+
+### `<textarea>`: 여러 줄 입력창
+
+ 속성:
+
+      rows = "2" 2줄 입력 가능
+
+      cols = "50" 50글자 입력 가능
+
+    - default 값 설정을 원할 시 : 태그의 안쪽에 입력
+
+     ex. <textarea rows="2"> default </textarea>
+
+
+
+
+## dropdown list: 제한된 공간에서 여러 가지 선택지 중 하나를 선택하는 form tag
+
+### `<select>`: 선택할 수 있도록 해주는 태그
+
+ 속성: 
+
+
+       name: 서버로 전송할 이름
+
+       multiple: ctrl 이용하여 다중 선택 가능
+ 
+### `<option>`: 선택지 태그 (select 태그 안에 넣음)
+
+ 속성: 
+
+       value: 서버로 전송될 때의 실제 데이터(컴퓨터가 받아들이기 편함)
