@@ -60,28 +60,52 @@ ex.
 
 ## 가상 클래스 선택자 <a id= "N5"></a>
 
-pseudo class selector : 클래스 선택자는 아님 특수한 선택을 하게 해주는 선택자
+* **pseudo class selector** : 클래스 선택자는 아님 특수한 선택을 하게 해주는 선택자
 
-`<a>` 에 style 사용 시
+   ex. `<a>` 에 style 사용 시
 
-:active = {마우스를 누르고 있을 때의 변화}
+   :active = {마우스를 누르고 있을 때의 변화}
 
-:hover = {마우스를 올려놨을 때의 변화 }
+   :hover = {마우스를 올려놨을 때의 변화 }
 
-:visited = {방문한 곳에 대한 변화}
+   :visited = {방문한 곳에 대한 변화}
 
-:link = {방문하지 않은 곳에 대한 변화}
+   :link = {방문하지 않은 곳에 대한 변화}
 
-:focus = {tab 키를 눌렀을 시 포커싱됨 엔터 누르면 링크 클릭됨} 색상변경도 가능
+   :focus = {tab 키를 눌렀을 시 포커싱됨 엔터 누르면 링크 클릭됨} 색상변경도 가능
 
 
 
 ## 다양한 선택자들 <a id= "N6"></a>
 
-**Universal Selector** : 모든 태그를 가리키는 선택자  (* 사용)
+* **Universal Selector** : 모든 태그를 가리키는 선택자  (* 사용)
 
-ex. a *, h1 *
+   ex. a *, h1 *
 
-**Adjacent Silbling Selector** : 특정 태그 옆에 있는 태그 가리키는 선택자 (+ 사용)
+* **Adjacent Silbling Selector** : 특정 태그 옆에 있는 태그 가리키는 선택자 (+ 사용)
 
-ex. h1 + input => h1 옆에 있는 input태그를 가리킴
+   ex. h1 + input => h1 옆에 있는 input태그를 가리킴
+
+* **General Sibling Selector** : 특정 태그에 인접한 모든 태그를 가리키는 선택자 (~ 사용)
+
+   ex. h1 ~ input => h1에 인접한 모든 input태그를 가리 킴
+
+* **Child Selector** : **직계 자식**만 가리키는 선택자 (> 사용)
+
+   ex. [부모 자식 선택자](#N4)
+
+* **First Child Pseudo-selector** : 자식 중 **첫번째**만 가리키는 선택자 (first-child 사용)
+
+   ex. ul:first-li
+ 
+* **Only Child pseudo-selector** : **단독**인 자식을 가리키는 선택자 (:only-child 사용)
+
+   ex. *:only-child (모든 element 의 자식에 해당)
+
+   형제가 있을 경우 해당 안 됨
+
+* **Last Chils Pseudo-selector** : 가장 뒤에 있는 element를 가리키는 선택자 (:last-child 사용)
+
+   ex. .table>*:last-child (class 선택자로 지정한 table의 모든 직계에서 가장 마지막 element)
+
+
