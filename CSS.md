@@ -80,19 +80,25 @@ ex.
 
 * **Universal Selector** : 모든 태그를 가리키는 선택자  (* 사용)
 
-   ex. a *, h1 *
+   ex. 
+
+   a *, h1 *
 
 
 
 * **Adjacent Silbling Selector** : 특정 태그 옆에 있는 태그 가리키는 선택자 (+ 사용)
 
-   ex. h1 + input => h1 옆에 있는 input태그를 가리킴
+   ex. 
+
+   h1 + input => h1 옆에 있는 input태그를 가리킴
 
 
 
 * **General Sibling Selector** : 특정 태그에 인접한 모든 태그를 가리키는 선택자 (~ 사용)
 
-   ex. h1 ~ input => h1에 인접한 모든 input태그를 가리 킴
+   ex. 
+
+   h1 ~ input => h1에 인접한 모든 input태그를 가리 킴
 
 
 
@@ -110,7 +116,9 @@ ex.
  
 * **Only Child pseudo-selector** : **단독**인 자식을 가리키는 선택자 (:only-child 사용)
 
-   ex. *:only-child => 모든 element 의 자식을 가리킴
+   ex. 
+
+   *:only-child => 모든 element 의 자식을 가리킴
 
    형제가 있을 경우 해당 안 됨
 
@@ -118,19 +126,25 @@ ex.
 
 * **Last Chils Pseudo-selector** : 가장 뒤에 있는 태그를 가리키는 선택자 (:last-child 사용)
 
-   ex. .table>*:last-child => class 선택자로 지정한 table의 모든 직계에서 가장 마지막 element
+   ex. 
+
+   .table>*:last-child => class 선택자로 지정한 table의 모든 직계에서 가장 마지막 element
 
 
 
 * **Nth Child Pseudo-selector** : n번째 해당하는 자식을 가리키는 선택자 (:nth-child(A) 사용)
 
-   ex. table:nth-child(3) => table의 3번째 자식을 가리킴
+   ex. 
+
+   table:nth-child(3) => table의 3번째 자식을 가리킴
 
 
 
 * **First of Type Selector** : 처음 등장하는 태그를 가리키는 선택자 (:first-of-type 사용)
 
-   ex. span:first-of-type => 가장 앞에 있는 span태그를 가리킴
+   ex. 
+   
+   span:first-of-type => 가장 앞에 있는 span태그를 가리킴
 
 
 
@@ -172,6 +186,7 @@ ex.
 
    center, right, left, justify(왼쪽, 오른쪽이 공평하게 화면 차지함)
 
+
 * **font-family** : 글꼴 지정해주는 속성
  
    ex.
@@ -179,3 +194,8 @@ ex.
    font-family: Arial, Verdana, "Helvetica Neue"; => 3개의 글꼴 우선순위 지정.
 
    serif, sans serif => 장식이 있고 없는 폰트를 의미하는 속성 (sans는 부정을 의미함)
+
+
+* **font-weight** : 글씨의 두께를 지정해주는 속성
+
+* **font** : font 속성의 모든 걸 한 번에 쓸 수 있는 속성 (* 작성 순서를 지켜야 됨)
