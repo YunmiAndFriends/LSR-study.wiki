@@ -224,3 +224,13 @@ ex.
 
 
 ## Box model <a id= "N9"></a>
+
+* **border** : border에 대한 속성값을 한 번에 줄 수 있음
+
+ex. border: 20px solid red;
+
+* **padding** : box의 안쪽 여백
+
+* **margin** : box의 바깥 여백
+
+* **width, height** : 너비, 높이 (inline 에는 적용 안 됨!!)  
