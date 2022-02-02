@@ -138,9 +138,9 @@ ex.
 
    ex. div:nth-of-type(2)  => div 중에서 2번째로 등장하는 태그를 가리킴
 
-   ex. div:nth-of-type(odd) => 홀수에 해당하는 태그 
+   ex. div:nth-of-type(odd) => 홀수에 해당하는 태그를 가리킴
 
-   ex. div:nth-of-type(even) => 짝수에 해당하는 태그 
+   ex. div:nth-of-type(even) => 짝수에 해당하는 태그를 가리킴
 
 
 
@@ -157,3 +157,10 @@ ex.
 
 
 ## 타이포그래피 <a id= "N7"></a>
+
+* **font-size** : 폰트의 사이즈를 지정해주는 속성 (px, em, rem (단위))
+
+   em, rem = 브라우저 설정에 따라 사이즈 달라짐
+
+
+* **color** : 폰트의 색깔을 지정해주는 속성
