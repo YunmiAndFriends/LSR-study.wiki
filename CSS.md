@@ -158,9 +158,24 @@ ex.
 
 ## 타이포그래피 <a id= "N7"></a>
 
-* **font-size** : 폰트의 사이즈를 지정해주는 속성 (px, em, rem (단위))
+* **font-size** : 글씨 사이즈를 지정해주는 속성 (px, em, rem (단위))
 
    em, rem = 브라우저 설정에 따라 사이즈 달라짐
 
 
-* **color** : 폰트의 색깔을 지정해주는 속성
+* **color** : 글씨 색깔을 지정해주는 속성
+
+   rgb, 16진수 사용 => rgb(255,0,0) #FF0000
+
+
+* **text-align** : 글씨 위치를 지정해주는 속성
+
+   center, right, left, justify(왼쪽, 오른쪽이 공평하게 화면 차지함)
+
+* **font-family** : 글꼴 지정해주는 속성
+ 
+   ex.
+
+   font-family: Arial, Verdana, "Helvetica Neue"; => 3개의 글꼴 우선순위 지정.
+
+   serif, sans serif => 장식이 있고 없는 폰트를 의미하는 속성 (sans는 부정을 의미함)
