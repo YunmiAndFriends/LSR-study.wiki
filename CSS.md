@@ -82,37 +82,67 @@ ex.
 
    ex. a *, h1 *
 
+
+
 * **Adjacent Silbling Selector** : 특정 태그 옆에 있는 태그 가리키는 선택자 (+ 사용)
 
    ex. h1 + input => h1 옆에 있는 input태그를 가리킴
+
+
 
 * **General Sibling Selector** : 특정 태그에 인접한 모든 태그를 가리키는 선택자 (~ 사용)
 
    ex. h1 ~ input => h1에 인접한 모든 input태그를 가리 킴
 
+
+
 * **Child Selector** : **직계 자식**만 가리키는 선택자 (> 사용)
 
    ex. [부모 자식 선택자](#N4)
 
+
+
 * **First Child Pseudo-selector** : 자식 중 **첫번째**만 가리키는 선택자 (first-child 사용)
 
    ex. ul:first-li
+
+
  
 * **Only Child pseudo-selector** : **단독**인 자식을 가리키는 선택자 (:only-child 사용)
 
-   ex. *:only-child (모든 element 의 자식에 해당)
+   ex. *:only-child => 모든 element 의 자식을 가리킴
 
    형제가 있을 경우 해당 안 됨
 
+
+
 * **Last Chils Pseudo-selector** : 가장 뒤에 있는 태그를 가리키는 선택자 (:last-child 사용)
 
-   ex. .table>*:last-child (class 선택자로 지정한 table의 모든 직계에서 가장 마지막 element)
+   ex. .table>*:last-child => class 선택자로 지정한 table의 모든 직계에서 가장 마지막 element
+
+
 
 * **Nth Child Pseudo-selector** : n번째 해당하는 자식을 가리키는 선택자 (:nth-child(A) 사용)
 
-   ex. table:nth-child(3) => table의 3번째 자식에 해당
+   ex. table:nth-child(3) => table의 3번째 자식을 가리킴
 
-* **First of Type Selector** : 처음 등장하는 태그를 가리키는 선택자 (:first-do-type 사용)
 
-   ex. span:first-of-type (가장 앞에 있는 span태그 해당)
 
+* **First of Type Selector** : 처음 등장하는 태그를 가리키는 선택자 (:first-of-type 사용)
+
+   ex. span:first-of-type => 가장 앞에 있는 span태그를 가리킴
+
+
+
+* **Nth of Type Selector** : n번째에 해당하는 태그를 가리키는 선택자 (:nth-of-type(A) 사용)
+
+   ex. div:nth-of-type(2)  => div 중에서 2번째로 등장하는 태그를 가리킴
+
+   ex. div:nth-of-type(odd) => 홀수에 해당하는 태그 
+
+   ex. div:nth-of-type(even) => 짝수에 해당하는 태그 
+
+
+* **Empty Selector** : 비어있는 태그를 가리키는 선택자 (:empty 사용)
+
+   ex. div:empty => 비어 있는 div 태그를 가리킴
