@@ -104,8 +104,15 @@ ex.
 
    형제가 있을 경우 해당 안 됨
 
-* **Last Chils Pseudo-selector** : 가장 뒤에 있는 element를 가리키는 선택자 (:last-child 사용)
+* **Last Chils Pseudo-selector** : 가장 뒤에 있는 태그를 가리키는 선택자 (:last-child 사용)
 
    ex. .table>*:last-child (class 선택자로 지정한 table의 모든 직계에서 가장 마지막 element)
 
+* **Nth Child Pseudo-selector** : n번째 해당하는 자식을 가리키는 선택자 (:nth-child(A) 사용)
+
+   ex. table:nth-child(3) => table의 3번째 자식에 해당
+
+* **First of Type Selector** : 처음 등장하는 태그를 가리키는 선택자 (:first-do-type 사용)
+
+   ex. span:first-of-type (가장 앞에 있는 span태그 해당)
 
