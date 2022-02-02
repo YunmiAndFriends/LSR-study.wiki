@@ -143,6 +143,14 @@ ex.
    ex. div:nth-of-type(even) => 짝수에 해당하는 태그 
 
 
+
 * **Empty Selector** : 비어있는 태그를 가리키는 선택자 (:empty 사용)
 
    ex. div:empty => 비어 있는 div 태그를 가리킴
+
+
+* **Negation Pseudo-class: (:not(X) 사용)
+
+   ex. :not(#fancy) => id값을 fancy로 갖지 않은 모든 태그를 가리킴
+ 
+   ex. div:not(:first-child) => 모든 div 태그 중에서 첫번째 자식이 아닌 것들 가리킴
