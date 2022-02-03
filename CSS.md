@@ -11,7 +11,10 @@
 9. [Box model](#N9)
 10. [포지션](#N10)
 11. [flex](#N11)
-12. [](#N12)
+12. [Multi column](#N12)
+11. [](#N13)
+11. [](#N14)
+11. [](#N15)
 
 ***
 
@@ -272,4 +275,29 @@ ex.
 
 - 레이아웃을 잡을 때 쓰는 기능
 
-* ****
+* **display** : 적용한 태그의 크기 지정
+
+* **flex-direction** : 적용한 태그의 위치를 지정
+
+   default = row , row-reverse(반대로), column, column-reverse(반대로)
+
+* **flex-basis** : flex의 방향에 해당하는 태그의 크기 지정
+
+* **flex-grow** : 해당된 영역을 n등분 해서 채움
+
+   ex. flex-grow: 1;
+
+* **flex-shrink** : 화면 줄였을 때 크기 줄어들지 않음
+
+* **align-items** : 화면에서 시작 하는 위치 값
+
+   default = stretch, flex-start, flex-end, baseline
+
+* **justify-content** : 선택한 content 위치를 지정함(화면 전체 상에서)
+
+   center, flex-start, flex-end, space-between, space-around
+
+* **align-content** : align-items와 비슷함. 한 행을 그룹으로 묶어서 그룹과 그룹 사이의 정렬 결정함
+
+
+## Multi column <a id= "N12"></a>   
