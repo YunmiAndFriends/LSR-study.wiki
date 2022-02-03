@@ -12,7 +12,7 @@
 10. [포지션](#N10)
 11. [flex](#N11)
 12. [Multi column](#N12)
-11. [](#N13)
+11. [media query](#N13)
 11. [](#N14)
 11. [](#N15)
 
@@ -228,6 +228,7 @@ ex.
    - 속성값에 !important 를 입력하면 가장 높은 우선순위로 변경됨 (좋은 방법x)
 
 
+
 ## Box model <a id= "N9"></a>
 
 * **border** : border에 대한 속성값을 한 번에 줄 수 있음
@@ -245,9 +246,10 @@ ex.
 * **box-sizing** : box 의 경계의 크기를 동일 시 함.  (box-sizing:border-box;)
 
 
+
 ## 포지션 <a id= "N10"></a>
 
-   -element의 위치를 지정하는 방식
+**- element의 위치를 지정하는 방식**
 
 * **relative** : 부모 element의 상대적 위치에 있음 (위치 이동하고 싶을 때, ofset쓰려면 사용해야 함.)
 
@@ -271,9 +273,10 @@ ex.
    ex. left:100px => 왼쪽으로 100px 만큼 떨어진 곳으로 이동함 (position을 줘야 함!)
 
 
+
 ## flex <a id= "N11"></a>
 
-- 레이아웃을 잡을 때 쓰는 기능
+**- 레이아웃을 잡을 때 쓰는 기능**
 
 * **display** : 적용한 태그의 크기 지정
 
@@ -300,4 +303,30 @@ ex.
 * **align-content** : align-items와 비슷함. 한 행을 그룹으로 묶어서 그룹과 그룹 사이의 정렬 결정함
 
 
+
 ## Multi column <a id= "N12"></a>   
+
+**- 화면이 큰 매체에서 사용하는 전통적인 레이아웃 기법**
+
+* **column-count** : 컬럼의 수 지정
+
+* **column-gap** : 컬럼 끼리의 간격 값 (여백)
+
+* **column-width** : 컬럼의 폭
+
+* **column-rule-style** : 컬럼 사이 절취선 (solid, dashed 등)
+
+* **column-rule-color**
+
+* **column-rule-width**
+
+* **column-span** : 컬럼들을 뛰어넘어서 자유롭게 자기 위치 찾아감 (:all 사용)
+
+
+## media query <a id= "N13"></a>   
+
+* ****
+
+* ****
+
+* ****
