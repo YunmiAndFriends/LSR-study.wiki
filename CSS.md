@@ -323,10 +323,11 @@ ex.
 * **column-span** : 컬럼들을 뛰어넘어서 자유롭게 자기 위치 찾아감 (:all 사용)
 
 
-## media query <a id= "N13"></a>   
-
-- 사용법 : @media(){} 
+## media query <a id= "N13"></a> 
+  
+ -사용법 : @media 
 
 ## float <a id= "N14"></a>   
 
-- 위치 변경 (ex. img와 글 같이 넣을 때 그림 위치 지정)
+**- 위치 변경 (ex. img와 글 같이 넣을 때 그림 위치 지정)**
+
