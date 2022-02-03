@@ -325,7 +325,7 @@ ex.
 
 ## media query <a id= "N13"></a>   
 
-   **사용법 : @media(){} **
+- 사용법 : @media(){} 
 
 ## float <a id= "N14"></a>   
 
