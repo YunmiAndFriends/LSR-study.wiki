@@ -13,7 +13,7 @@
 11. [flex](#N11)
 12. [Multi column](#N12)
 11. [media query](#N13)
-11. [](#N14)
+11. [float](#N14)
 11. [](#N15)
 
 ***
