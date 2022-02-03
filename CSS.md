@@ -233,6 +233,8 @@ ex.
 
 * **margin** : box의 바깥 여백
 
+   margin 겹침 현상 = 두 개의 태그에 마진 값을 주면 더 큰 마진값이 태그 사이의 간격이 됨
+
 * **width, height** : 너비, 높이 (inline 에는 적용 안 됨!!)  
 
 * **box-sizing** : box 의 경계의 크기를 동일 시 함.  (box-sizing:border-box;)
