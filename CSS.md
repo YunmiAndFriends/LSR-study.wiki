@@ -12,9 +12,11 @@
 10. [포지션](#N10)
 11. [flex](#N11)
 12. [Multi column](#N12)
-11. [media query](#N13)
-11. [float](#N14)
-11. [](#N15)
+13. [media query](#N13)
+14. [float](#N14)
+15. [배경](#N15)
+16. [filter](#N16)
+
 
 ***
 
@@ -331,3 +333,36 @@ ex.
 
 **- 위치 변경 (ex. img와 글 같이 넣을 때 그림 위치 지정)**
 
+ 
+## 배경 <a id= "N15"></a>
+
+* **background-color** : 배경 색
+
+* **background-image** : 배경 사진
+
+* **background-repeat** : 배경 사진 반복 결정 
+
+* **background-attachment** : 배경 사진 스크롤 결정
+
+   fixed, scroll
+
+* **background-size** : 배경 사진 크기 설정 (너비, 높이)
+
+   cover, contain (화면 전체를 사용, 사진의 모든 부분이 나오게 함(여백 생김))
+
+* **background** : 배경 색, 사진, 반복, 스크롤 등 한 번에 설정 가능
+
+
+## filter <a id= "N16"></a>
+
+   사용 방법
+
+   -webkit-filter : blur(5px) or grayscale
+
+   -o-filter(3px)
+
+   filter(3px)
+
+* **grayscale** : 흑백 효과 주는 정도 0에서 100%까지
+
+* **blur** : 블러 효과 (단위 :px) (텍스트에도 가능)
