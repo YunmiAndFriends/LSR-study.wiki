@@ -19,6 +19,11 @@
 17. [blend](#N17)
 18. [transform](#N18)
 19. [transition](#N19)
+20. [link & import](#N20)
+21. [코드 경량화(minify)](#N21)
+22. [preprocesser](#N22)
+23. [Fontello](#N23)
+
 
 
 ***
@@ -403,3 +408,29 @@ ex.
 ease : 천천히 멈춤 ( 좀 더 자연스러움 )
 
 linear : 갑자기 멈춤
+
+
+
+## link & import <a id= "N20"></a>
+
+`<link rel="stylesheet" href="style.css">`
+
+  href 에 생성한 css파일 넣음
+
+
+## 코드 경량화(minify) <a id= "N21"></a>
+
+ctrl + alt + m
+
+minify on save
+
+## preprocesser <a id= "N22"></a>
+
+문법, 문법 변환기(컴파일)
+
+
+## Fontello <a id= "N23"></a>
+
+
+
+
