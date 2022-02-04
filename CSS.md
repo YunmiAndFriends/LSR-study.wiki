@@ -397,3 +397,9 @@ ex.
 
 
 * **transition** : 위에 두 개 한 번에 적을 수 있음
+
+* **transition-timing-function** : (ease, linear)
+
+ease : 천천히 멈춤 ( 좀 더 자연스러움 )
+
+linear : 갑자기 멈춤
