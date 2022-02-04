@@ -426,11 +426,12 @@ minify on save
 
 ## preprocesser <a id= "N22"></a>
 
-문법, 문법 변환기(컴파일)
+  문법, 문법 변환기(컴파일)
 
 
 ## Fontello <a id= "N23"></a>
 
+  특정 문자를 입력할 시 특정 이미지로 표현되게 함
 
 
 
