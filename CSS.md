@@ -5,7 +5,7 @@
 3. [선택자의 종류](#N3)
 4. [부모 자식 선택자](#N4)
 5. [가상 클래스 선택자](#N5)
-6. [다양한 선택자들](#N6)
+6. [다양한 선택자들](#N6) 
 7. [타이포그래피](#N7)
 8. [캐스케이딩](#N8)
 9. [Box model](#N9)
@@ -17,8 +17,8 @@
 15. [배경](#N15)
 16. [filter](#N16)
 17. [blend](#N17)
-18. [](#N18)
-19. [](#N19)
+18. [transform](#N18)
+19. [transition](#N19)
 
 
 ***
@@ -372,3 +372,28 @@ ex.
 
 
 ## blend <a id= "N17"></a>
+
+* **background-blend-mode** : 배경 사진과 색상을 혼합할 때 사용
+
+* **mix-blend-mode** : 배경 사진과 적용된 element의 시각적 효과 
+
+
+
+## transform <a id= "N18"></a>
+
+- 해당 태그 모양 변경 (회전, 크기, 이동, 기울기 등)
+
+
+
+## transition <a id= "N19"></a>
+
+- 장면 전환
+
+* **transition-property** : 장면 전환 효과를 줄 대상
+
+   ex. all, transform 등  
+
+* **transition-duration** : 효과 지속 기간(시간)
+
+
+* **transition** : 위에 두 개 한 번에 적을 수 있음
