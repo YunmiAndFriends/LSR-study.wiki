@@ -12,3 +12,10 @@
 10. [](#N10)
 
 ***
+
+
+## JAVASCRIPT란?<a id= "N1"></a>
+
+#### HTML : 정보
+#### CSS : 디자인
+#### JAVASCRIPT : 웹브라우저, HTML 제어
